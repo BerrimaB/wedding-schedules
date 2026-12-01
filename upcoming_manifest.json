@@ -1,53 +1,13 @@
 {
-  "generated_at": "2026-11-24T15:22:16",
+  "generated_at": "2026-12-02T08:51:31",
   "jobs": [
     {
-      "title": "WS_HE_26.11.26",
-      "booking_date": "2026-11-26",
-      "client": "Vanessa & Tyler",
-      "venue": "THE BOOK BARN",
+      "title": "WS_Gilbert_02.12.26",
+      "booking_date": "2026-12-02",
+      "client": "Jake & Claire",
+      "venue": "CENTENNIAL VINEYARDS",
       "status": "LOCAL READY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_HE_26.11.26/"
-    },
-    {
-      "title": "WS_Coman_28.11.26",
-      "booking_date": "2026-11-28",
-      "client": "James & Whitney",
-      "venue": "8 East St, Robertson",
-      "status": "LOCAL READY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_Coman_28.11.26/"
-    },
-    {
-      "title": "WS_Faccin_28.11.26",
-      "booking_date": "2026-11-28",
-      "client": "Jessica & Ian",
-      "venue": "SOMERLEY HOUSE",
-      "status": "LOCAL READY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_Faccin_28.11.26/"
-    },
-    {
-      "title": "WS_Friedlander_29.11.26",
-      "booking_date": "2026-11-29",
-      "client": "Jessica & Daniel",
-      "venue": "THE STABLES",
-      "status": "DB ONLY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_Friedlander_29.11.26/"
-    },
-    {
-      "title": "WS_Hazelton_29.11.26",
-      "booking_date": "2026-11-29",
-      "client": "John & Rachel",
-      "venue": "GROWWILD",
-      "status": "LOCAL READY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_Hazelton_29.11.26/"
-    },
-    {
-      "title": "test",
-      "booking_date": "2026-11-29",
-      "client": "test",
-      "venue": "GROWWILD",
-      "status": "DB ONLY",
-      "url": "https://berrimab.github.io/wedding-schedules/test/"
+      "url": "https://berrimab.github.io/wedding-schedules/WS_Gilbert_02.12.26/"
     },
     {
       "title": "WS_Shelton_04.12.26",
@@ -56,6 +16,14 @@
       "venue": "ST FRANCIS XAVIER",
       "status": "LOCAL READY",
       "url": "https://berrimab.github.io/wedding-schedules/WS_Shelton_04.12.26/"
+    },
+    {
+      "title": "WS_Kemp_05.12.26",
+      "booking_date": "2026-12-05",
+      "client": "Grace & Miller",
+      "venue": "CAOURA CLIFFS RECEPTION HALL",
+      "status": "DB ONLY",
+      "url": "https://berrimab.github.io/wedding-schedules/WS_Kemp_05.12.26/"
     }
   ]
 }
