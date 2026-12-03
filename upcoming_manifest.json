@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:44:56",
+  "generated_at": "2026-12-04T10:47:13",
   "jobs": [
     {
       "title": "WS_Shelton_04.12.26",
@@ -22,7 +22,7 @@
       "booking_date": "2026-12-11",
       "client": "Alex & Pia",
       "venue": "Thenford Farm",
-      "status": "DB ONLY",
+      "status": "LOCAL READY",
       "url": "https://berrimab.github.io/wedding-schedules/WS_Pia_Alex_11.12.26/"
     }
   ]
