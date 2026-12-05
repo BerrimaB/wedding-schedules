@@ -1,28 +1,20 @@
 {
-  "generated_at": "2026-12-04T10:47:13",
+  "generated_at": "2026-12-06T10:50:31",
   "jobs": [
     {
-      "title": "WS_Shelton_04.12.26",
-      "booking_date": "2026-12-04",
-      "client": "Ashleigh & Jacob",
-      "venue": "ST FRANCIS XAVIER",
+      "title": "test",
+      "booking_date": "2026-12-06",
+      "client": "test",
+      "venue": "GROWWILD",
       "status": "LOCAL READY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_Shelton_04.12.26/"
-    },
-    {
-      "title": "WS_Kemp_05.12.26",
-      "booking_date": "2026-12-05",
-      "client": "Grace & Miller",
-      "venue": "CAOURA CLIFFS RECEPTION HALL",
-      "status": "LOCAL READY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_Kemp_05.12.26/"
+      "url": "https://berrimab.github.io/wedding-schedules/test/"
     },
     {
       "title": "WS_Pia_Alex_11.12.26",
       "booking_date": "2026-12-11",
       "client": "Alex & Pia",
       "venue": "Thenford Farm",
-      "status": "LOCAL READY",
+      "status": "DB ONLY",
       "url": "https://berrimab.github.io/wedding-schedules/WS_Pia_Alex_11.12.26/"
     }
   ]
