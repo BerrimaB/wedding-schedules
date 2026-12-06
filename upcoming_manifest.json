@@ -1,21 +1,4 @@
 {
-  "generated_at": "2026-12-06T19:27:57",
-  "jobs": [
-    {
-      "title": "test",
-      "booking_date": "2026-12-10",
-      "client": "test",
-      "venue": "GROWWILD",
-      "status": "LOCAL READY",
-      "url": "https://berrimab.github.io/wedding-schedules/test/"
-    },
-    {
-      "title": "WS_Pia_Alex_11.12.26",
-      "booking_date": "2026-12-11",
-      "client": "Alex & Pia",
-      "venue": "Thenford Farm",
-      "status": "DB ONLY",
-      "url": "https://berrimab.github.io/wedding-schedules/WS_Pia_Alex_11.12.26/"
-    }
-  ]
+  "generated_at": null,
+  "jobs": []
 }
